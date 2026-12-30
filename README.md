@@ -1,4 +1,4 @@
-# ماند (Maand) — Y2K CD Music Recommender
+# ماند (Maand) —  Music Recommender
 
 A Data Mining Theory + Lab project built by **Ayman, Manahil, Izzah, and Nabiha**.
 
