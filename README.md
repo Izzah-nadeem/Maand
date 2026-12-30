@@ -12,11 +12,3 @@ On first launch, `app.py` connects directly to the **Hugging Face Dataset Server
 - 30-second audio previews and album art are fetched on click from the public **iTunes Search API**.
 - `data/ratings.csv` stores the sparse rating matrix for the 4 group members (**Ayman, Manahil, Izzah, Nabiha**).
 
-## Run Locally
-```bash
-pip install -r requirements.txt
-streamlit run app.py
-```
-
-## Deploy to Streamlit Community Cloud
-Push this folder to a public GitHub repository and deploy `app.py` on [share.streamlit.io](https://share.streamlit.io).
